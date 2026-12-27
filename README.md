@@ -61,7 +61,7 @@ All monitoring components are initially hosted on Linux01.
 | Lab | Topic | Status |
 |---|---|---|
 | 00 | [Environment Setup](labs/00-environment-setup/README.md) | Completed |
-| 01 | Monitoring and Observability Fundamentals | Planned |
+| 01 | [Monitoring and Observability Fundamentals](labs/01-monitoring-fundamentals/README.md) | Completed |
 | 02 | Linux Resource Monitoring | Planned |
 | 03 | Node Exporter and Metrics Collection | Planned |
 | 04 | Prometheus Installation and Configuration | Planned |
