@@ -1,0 +1,21 @@
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.log
+
+# Monitoring runtime data
+data/
+prometheus-data/
+grafana-data/
+*.db
+*.db-wal
+*.db-shm
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
