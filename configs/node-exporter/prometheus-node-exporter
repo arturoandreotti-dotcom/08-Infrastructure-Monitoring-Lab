@@ -1,0 +1,4 @@
+# Node Exporter environment configuration
+# Destination: /etc/default/prometheus-node-exporter
+
+ARGS="--web.listen-address=127.0.0.1:9100"
