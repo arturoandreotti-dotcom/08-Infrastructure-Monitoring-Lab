@@ -66,7 +66,7 @@ All monitoring components are initially hosted on Linux01.
 | 03 | [Node Exporter and Metrics Collection](labs/03-node-exporter/README.md) | Completed |
 | 04 | [Prometheus Installation and Configuration](labs/04-prometheus/README.md) | Completed |
 | 05 | [PromQL and Metrics Analysis](labs/05-promql/README.md) | Completed |
-| 06 | Grafana and Dashboard Development | Planned |
+| 06 | [Grafana and Dashboard Development](labs/06-grafana/README.md) | Completed |
 | 07 | Alerting and Threshold Management | Planned |
 | 08 | Service Monitoring and Incident Response | Planned |
 | 09 | Monitoring Security and Access Control | Planned |
